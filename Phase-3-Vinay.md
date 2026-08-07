@@ -1,5 +1,3 @@
-# Person A - Lead Software Architect & Backend Engineer
-
 ## Role
 
 You are responsible for designing, developing, and maintaining the core platform architecture. Your work forms the foundation upon which every feature is built.
